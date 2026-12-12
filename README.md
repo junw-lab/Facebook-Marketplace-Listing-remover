@@ -1,6 +1,7 @@
 # Facebook Marketplace Listing Remover
 
-When using facebook marketplace, I faced the recurring issue of unwanted listings constantly reappearing on my feed, clouding up my feed and making it harder to see genuinely good listings. I made this tool predominantly from javascript which adds a little X besides the title of each listing. However, whilst it works fine at the moment, in the long term it is not very reliable. Unfortunately, they do not use descriptive labels, therefore requiring updates to the extension when facebook changes their layout
+When using facebook marketplace, I faced the recurring issue of unwanted listings constantly reappearing on my feed, clouding up my feed and making it harder to see genuinely good listings. I made this tool predominantly from javascript which adds a little X besides the title of each listing. There is also an option to restore all listings, which can be done by opening the menu by clicking the extension icon. However, whilst it works fine at the moment, in the long term it is not very reliable. Unfortunately, they do not use descriptive labels, therefore requiring updates to the extension when facebook changes their layout
+
 
 ## Installation
 1. Download files as a zip
